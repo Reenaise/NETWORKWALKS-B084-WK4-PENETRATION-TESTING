@@ -168,4 +168,4 @@ The assessment followed a standard black-box methodology:
 This engagement demonstrates that Mediroza General Hospital's patient portal and web server configuration currently expose highly sensitive patient, staff and corporate data to any unauthenticated internet user. The recommendations above should be actioned immediately, beginning with the Critical-rated findings, to bring the environment to an acceptable level of risk.**PENETRATION TESTING REPORT**  
 **Mediroza General Hospital**  
 *Target: medirozahospital.com*  
-Networkwalks Cybersecurity Internship — Batch B083 — Week 4  
+Networkwalks Cybersecurity Internship — Batch B084 — Week 4  
